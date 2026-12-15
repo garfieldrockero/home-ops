@@ -83,7 +83,7 @@ spec:
       enabled: true
       image:
         # renovate: depName=fireflyiii/data-importer datasource=docker
-        tag: "version-2.3.2@sha256:186035e61b7cefd448b8cbced15667653ec2c7ae5d5aa0aa9fe7902d09488325"
+        tag: "version-2.3.12@sha256:ac7e3a7c7f904bde3d4af6f88c3d30a8a23c27febcdba1321dece2b282c1003f"
       fireflyiii:
         url: "http://firefly-iii"
       config:
