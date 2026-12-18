@@ -75,7 +75,7 @@ spec:
       enabled: true
       image:
         # renovate: depName=fireflyiii/core datasource=docker
-        tag: "version-6.6.3@sha256:a7cc158e43ee4856ef0a37017a9d497494ed5764b46505720e296c9b3fa79d30"
+        tag: "version-6.7.17@sha256:784b7dadc1fb04cfb29f130c5590dfe6dd38274b0f819efc9d8e2512b9fe79ae"
       config:
         existingSecret: firefly-iii-secrets
 
