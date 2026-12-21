@@ -50,7 +50,7 @@ spec:
           main:
             image:
               # renovate: depName=ghcr.io/immich-app/immich-server datasource=docker
-              tag: "v3.1.0@sha256:b434cb9287eea1471c9974845914d4dd328c9c2d652e446ed4930f99944f0ceb"
+              tag: "v4.0.1@sha256:f77527b0defb6cb2a031913d654664096258383d80888cae77c15661b9593907"
             env:
               DB_HOSTNAME: "immich-postgres-rw"
               DB_PORT: "5432"
