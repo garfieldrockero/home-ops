@@ -15,15 +15,6 @@ spec:
         app: browser-sockpuppet
     spec:
       automountServiceAccountToken: false
-      affinity:
-        nodeAffinity:
-          requiredDuringSchedulingIgnoredDuringExecution:
-            nodeSelectorTerms:
-              - matchExpressions:
-                  - key: node.homelab/cpu-tier
-                    operator: In
-                    values:
-                      - high
       containers:
         - name: browser
           # renovate: depName=dgtlmoon/sockpuppetbrowser datasource=docker
@@ -159,15 +150,6 @@ spec:
         app: changedetection
     spec:
       automountServiceAccountToken: false
-      affinity:
-        nodeAffinity:
-          requiredDuringSchedulingIgnoredDuringExecution:
-            nodeSelectorTerms:
-              - matchExpressions:
-                  - key: node.homelab/cpu-tier
-                    operator: In
-                    values:
-                      - high
       containers:
         - name: changedetection
           # renovate: depName=ghcr.io/dgtlmoon/changedetection.io datasource=docker

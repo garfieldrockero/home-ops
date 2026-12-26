@@ -80,8 +80,6 @@ spec:
       controllers:
         main:
           pod:
-            nodeSelector:
-              node.homelab/cpu-tier: high
             automountServiceAccountToken: false
             securityContext:
               fsGroup: 3002
@@ -106,8 +104,6 @@ spec:
       controllers:
         main:
           pod:
-            nodeSelector:
-              node.homelab/cpu-tier: high
             automountServiceAccountToken: false
             securityContext:
               fsGroup: 3002

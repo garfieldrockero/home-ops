@@ -24,7 +24,7 @@ spec:
       retries: 3
   values:
     deployment:
-      replicas: 2
+      replicas: 1
       podAnnotations:
         prometheus.io/port: "8082"
         prometheus.io/scrape: "true"
@@ -66,17 +66,6 @@ spec:
       annotations:
         metallb.io/address-pool: "${METALLB_POOL_HOME}"
         metallb.io/loadBalancerIPs: "${TRAEFIK_LB_IP}"
-
-    affinity:
-      podAntiAffinity:
-        requiredDuringSchedulingIgnoredDuringExecution:
-          - labelSelector:
-              matchExpressions:
-                - key: app.kubernetes.io/name
-                  operator: In
-                  values:
-                    - traefik
-            topologyKey: kubernetes.io/hostname
 
     ingressRoute:
       dashboard:
