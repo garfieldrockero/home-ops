@@ -34,10 +34,7 @@ This repository contains the declarative configuration for my home Kubernetes cl
 | [Longhorn](https://longhorn.io/) | Distributed block storage |
 | [cert-manager](https://cert-manager.io/) | TLS certificate management (Let's Encrypt + Cloudflare DNS) |
 | [CloudNative PG](https://cloudnative-pg.io/) | PostgreSQL operator (CNPG) |
-| [OpenObserve](https://openobserve.ai/) | Observability platform (logs, metrics, traces) |
 | [Immich](https://immich.app/) | Self-hosted photo and video manager |
-| [Firefly III](https://www.firefly-iii.org/) | Personal finance manager |
-| [Ollama](https://ollama.com/) | Local LLM inference |
 | [Changedetection.io](https://changedetection.io/) | Web change monitoring |
 | [Valkey](https://valkey.io/) | In-memory cache (Redis fork, bundled with Immich) |
 | [SOPS](https://github.com/getsops/sops) + [age](https://github.com/FiloSottile/age) | Secrets encryption |
@@ -67,12 +64,10 @@ cluster/
 │
 └── apps/                    # Applications (organised by namespace)
     ├── network/
-    │   └── openobserve/     # OpenObserve StatefulSet
+    │   └── ingress/         # IngressRoutes, middlewares and internal CA for Traefik
     ├── home/
-    │   ├── firefly-iii/     # Firefly III + data importer (firefly-db PostgreSQL)
     │   └── immich/          # Immich + CNPG cluster + Valkey cache
     └── tools/
-        ├── ollama/          # Ollama LLM inference
         └── changedetection/ # Changedetection.io
 
 .github/

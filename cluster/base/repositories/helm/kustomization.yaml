@@ -3,6 +3,5 @@ kind: Kustomization
 resources:
   - metallb.yaml
   - longhorn.yaml
-  - firefly-iii.yaml
   - cnpg.yaml
   - traefik.yaml

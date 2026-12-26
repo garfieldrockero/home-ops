@@ -22,12 +22,6 @@
       "minimumReleaseAge": "14 days"
     },
     {
-      "description": "fireflyiii images use version-X.Y.Z tag format",
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["fireflyiii/core", "fireflyiii/data-importer"],
-      "versioning": "regex:^version-(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
-    },
-    {
       "description": "Disable digest and pin updates for manually pinned images",
       "matchDatasources": ["docker"],
       "matchPackageNames": [
@@ -35,11 +29,6 @@
         "dgtlmoon/sockpuppetbrowser"
       ],
       "matchUpdateTypes": ["digest", "pin", "pinDigest"],
-      "enabled": false
-    },
-    {
-      "description": "Ignore o2cr.ai registry (not accessible by Renovate)",
-      "matchPackagePatterns": ["^o2cr\\.ai/"],
       "enabled": false
     },
     {
@@ -53,12 +42,6 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["ghcr.io/immich-app/immich-server"],
       "allowedVersions": "/^v\\d+\\.\\d+\\.\\d+$/"
-    },
-    {
-      "description": "Ollama: only stable CPU releases, no RC or ROCm variants",
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["ollama/ollama"],
-      "allowedVersions": "/^\\d+\\.\\d+\\.\\d+$/"
     },
     {
       "description": "Flux controllers: only stable releases, no alpha/beta/RC",
