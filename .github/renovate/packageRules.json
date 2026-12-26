@@ -26,7 +26,8 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": [
         "ghcr.io/dgtlmoon/changedetection.io",
-        "dgtlmoon/sockpuppetbrowser"
+        "dgtlmoon/sockpuppetbrowser",
+        "ghcr.io/immich-app/immich-server"
       ],
       "matchUpdateTypes": ["digest", "pin", "pinDigest"],
       "enabled": false
