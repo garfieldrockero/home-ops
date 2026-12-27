@@ -52,7 +52,7 @@ spec:
               # Sin digest: este tag lo comparten server y machine-learning, que son
               # imagenes distintas. El digest de una no existe en la otra.
               # renovate: depName=ghcr.io/immich-app/immich-server datasource=docker
-              tag: "v3.1.0"
+              tag: "v4.0.1"
             env:
               DB_HOSTNAME: "immich-postgres-rw"
               DB_PORT: "5432"
